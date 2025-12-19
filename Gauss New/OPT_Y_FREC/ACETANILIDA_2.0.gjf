@@ -1,0 +1,48 @@
+%nprocshared=16
+%chk=C:\Users\Fidel\Documents\Gauss New\OPT_Y_FREC\ACETANILIDA_2.0.chk
+# opt freq b3lyp/6-311++g(d,p) geom=connectivity
+
+Title Card Required
+
+0 1
+ C(PDBName=C,ResName=UNL,ResNum=1)                     1.09500000   -0.15700000   -0.29700000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     2.56400000    0.16800000   -0.18000000
+ O(PDBName=O,ResName=UNL,ResNum=1)                     2.93400000    1.20000000    0.36600000
+ N(PDBName=N,ResName=UNL,ResNum=1)                     3.35900000   -0.79600000   -0.77300000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     4.76700000   -0.81900000   -0.85300000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     5.35200000   -1.90300000   -1.52300000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     6.74000000   -2.00200000   -1.64600000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     7.55900000   -1.01800000   -1.09900000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     6.98700000    0.06200000   -0.43100000
+ C(PDBName=C,ResName=UNL,ResNum=1)                     5.59700000    0.16100000   -0.30800000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     0.54000000    0.38400000    0.47500000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     0.92000000   -1.22700000   -0.15400000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     0.73400000    0.14600000   -1.28300000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     2.88100000   -1.57500000   -1.20900000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     4.73700000   -2.68500000   -1.96000000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     7.18200000   -2.84600000   -2.16800000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     8.63900000   -1.09000000   -1.19200000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     7.62000000    0.83400000   -0.00100000
+ H(PDBName=H,ResName=UNL,ResNum=1)                     5.19600000    1.02000000    0.22200000
+
+ 1 2 1.0 11 1.0 12 1.0 13 1.0
+ 2 3 2.0 4 1.0
+ 3
+ 4 5 1.0 14 1.0
+ 5 6 1.5 10 1.5
+ 6 7 1.5 15 1.0
+ 7 8 1.5 16 1.0
+ 8 9 1.5 17 1.0
+ 9 10 1.5 18 1.0
+ 10 19 1.0
+ 11
+ 12
+ 13
+ 14
+ 15
+ 16
+ 17
+ 18
+ 19
+
+
